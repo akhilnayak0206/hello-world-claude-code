@@ -11,6 +11,10 @@ This project demonstrates a stunning HTML page that showcases Claude's capabilit
 - Responsive design
 - Modern typography
 
+## Preview
+
+![Claude is Working UI Preview](screenshot.png)
+
 ## Viewing the Page
 
 Simply open `index.html` in any web browser to experience the impressive UI.
